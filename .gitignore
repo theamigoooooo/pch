@@ -1,0 +1,89 @@
+# ------------------------------
+# Build directories
+# ------------------------------
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+lib/
+
+# ------------------------------
+# CMake generated files
+# ------------------------------
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Makefile
+install_manifest.txt
+Testing/
+
+# ------------------------------
+# Ninja
+# ------------------------------
+.ninja_deps
+.ninja_log
+build.ninja
+
+# ------------------------------
+# Object files
+# ------------------------------
+*.o
+*.obj
+*.lo
+*.slo
+
+# ------------------------------
+# Static / Dynamic libraries
+# ------------------------------
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# ------------------------------
+# Executables
+# ------------------------------
+*.exe
+*.out
+*.app
+
+# ------------------------------
+# Debug / profiling
+# ------------------------------
+*.dSYM/
+*.gcno
+*.gcda
+*.gcov
+*.prof
+*.gmon
+
+# ------------------------------
+# Editor / IDE
+# ------------------------------
+
+# VSCode
+.vscode/
+
+# CLion
+.idea/
+
+# Visual Studio
+.vs/
+*.vcxproj*
+*.sln
+*.user
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ------------------------------
+# OS files
+# ------------------------------
+.DS_Store
+Thumbs.db

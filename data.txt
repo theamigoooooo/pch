@@ -1,0 +1,8 @@
+initial without pch:
+107.22s user 3.61s system 99% cpu 1:51.32 total
+
+with pch:
+41.00s user 3.73s system 99% cpu 44.966 total
+
+
+
